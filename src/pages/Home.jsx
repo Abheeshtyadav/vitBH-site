@@ -1,5 +1,6 @@
 import Top from "../components/home/mcard"
 import anime from "../assets/anime.jpg"
+import { VscWorkspaceTrusted } from "react-icons/vsc";
 function Home() {
     return (
 
@@ -10,7 +11,12 @@ function Home() {
                     <h1>Vit Bhopal hostel reviews</h1>
                 </div>
                 <div className=" text-white flex justify-center">
-                    <div className="bg-gray-800 rounded-2xl p-3 mt-3">
+                    <div className="bg-gray-800 rounded-2xl p-3 mt-3 flex">
+                        <div className="text-xl p-1">
+                            <VscWorkspaceTrusted />
+
+                        </div>
+                        
                         <p>Verified reviews by trusted seniors</p>
 
                     </div>
@@ -23,6 +29,12 @@ function Home() {
 
         <div>
             
+        </div>
+        <div className="bg-gray-800 h-200 flex justify-center ">
+            <div>
+                <h1>Hi</h1>
+
+            </div>
         </div>
         
         </>
