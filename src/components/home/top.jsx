@@ -1,7 +1,0 @@
-function Top(){
-    return(
-        <>
-        
-        </>
-    )
-}
