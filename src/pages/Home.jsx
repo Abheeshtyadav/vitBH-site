@@ -4,7 +4,7 @@ function Home() {
     return (
 
         <>
-        <div className="flex justify-center mt-7">
+        <div className="flex justify-center mt-7 ">
             <div className="m-7 p-4 gap-1">
                 <div className="text-5xl text-amber-100 bg-gray-800 p-3 rounded-2xl">
                     <h1>Vit Bhopal hostel reviews</h1>
@@ -18,6 +18,11 @@ function Home() {
                 </div>
 
             </div>
+        </div>
+
+
+        <div>
+            
         </div>
         
         </>
