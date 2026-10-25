@@ -32,7 +32,7 @@ function Home() {
         </div>
         <div className="bg-gray-800 h-200 flex justify-center ">
             <div>
-                <h1>Hi</h1>
+                <h1>Coming Soon</h1>
 
             </div>
         </div>
