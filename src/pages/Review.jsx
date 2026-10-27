@@ -45,7 +45,7 @@ const hostelData = {
     name: "Girls block 2",
     rooms: "Double/Triple/4 Bedded/6 Bedded/8 Bedded",
     mess: "Mayuri Girls Block 2",
-    air: "Double/Triple/4 Bedded",
+    air: "AC and Non Ac rooms",
     wifi: "10 mbps unlimited data",
     extra: "",
     laundry: "₹10 per garment + ₹5 for ironing",
