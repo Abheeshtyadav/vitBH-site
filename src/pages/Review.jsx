@@ -1,10 +1,13 @@
 import { useParams } from "react-router-dom"
 import Lay from "../components/review/lay"
+import Rev from "../components/review/rev"
 import bh1 from '../assets/block1.jpeg'
 import bh from '../assets/restb.jpeg'
 import gh1 from '../assets/gh1.jpeg'
 import gh2 from '../assets/gh2.jpeg'
 import specialb from '../assets/sbg.jpeg'
+
+
 
 const hostelData = {
   bh1: {
@@ -64,10 +67,15 @@ function Review() {
   const { id } = useParams()
   const curr = hostelData[id]
   console.log(curr)
+  
 
   if (!curr) {
     return <div className="p-8 text-center text-gray-600">Hostel not found.</div>
   }
+
+
+
+
 
   return (
     <>
@@ -86,6 +94,30 @@ function Review() {
         
       <Lay img={curr.img} rooms={curr.rooms} mess = {curr.mess} wifi={curr.wifi} air={curr.air} extra={curr.extra}  laundry={curr.laundry}/>
     </div>
+
+    <div className="border border-black rounded-2xl md:mx-50 mt-5 gap-3">
+        <div className="flex justify-center bg-gray-950 p-4 text-5xl rounded-t-2xl">
+            <h1 className="text-white">Reviews</h1>
+
+        </div>
+
+        <div>
+            <Rev hos={id}/>
+
+        </div>
+
+
+
+
+
+        <div className="flex justify-center bg-gray-950 p-4 text-5xl rounded-b-2xl">
+            <h1 className="text-white">End of the list</h1>
+
+        </div>
+        
+
+    </div>
+
     </>
   )
 }
