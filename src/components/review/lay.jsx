@@ -1,54 +1,76 @@
-import anime from '../../assets/anime.jpg'
-function Lay(props){
-    const a = "no"
-    return(
-        <>
-        <div>
-            <div className="grid grid-flow-col grid-rows-10 md:grid-rows-5 gap-2">
-                <div className="row-span-4 flex justify-center max-h-125">
-                    <img src={props.img} className='rounded-2xl'></img>
-                </div>
-                <div className="bg-gray-900 border-2 rounded-2xl border-gray-950 wrap-break-word text-white p-3">
-                    <div>
-                        <h1 className='text-3xl'>Rooms</h1>
+import { useState } from "react";
 
-                    </div>
-                    <div>
-                         <p>{props.rooms}</p>
+function Lay(props) {
+  // Tracks image load state
+  const [load, setLoad] = useState(true);
 
-                    </div>
-                    
-                   
-                </div>
-                <div className="bg-gray-800 border-1 rounded-2xl border-gray-950 text-white p-3">
-                    <h1 className='text-2xl'>Mess</h1>
-                    <p>{props.mess}</p>
-                    
-                </div>
-                <div className="bg-gray-800 border-1 rounded-2xl border-gray-950  text-white p-3">
-                    <h1 className='text-2xl'>Air Conditioning</h1>
-                    <p className='text-green-600'>{props.air}</p>
-                </div>
-                <div className="bg-gray-800 border-1 rounded-2xl border-gray-950 text-white p-3">
-                    <h1 className='text-2xl'>Connectivity</h1>
-                    <p>{props.wifi}</p>
-                </div>
-                
-                <div className="bg-gray-800 border-1 rounded-2xl border-gray-950 text-white p-3">
-                    <h1 className='text-2xl'>laundry</h1>
-                    <p>{props.laundry}</p>
-                </div>
-                <div className="bg-gray-800 border-1 rounded-2xl border-gray-950 text-white p-3">
-                    <h1 className='text-2xl'>Extra</h1>
-                    <p>{props.extra}</p>
-                </div>
+  // Helper to color-code yes/no values
+  const getStatusColor = (val) => {
+    if (!val) return "text-gray-300";
+    return val.toLowerCase().includes("yes") || val.toLowerCase().includes("available")
+      ? "text-emerald-400 font-semibold"
+      : "text-rose-400 font-semibold";
+  };
+
+  return (
+    <div className="w-full">
+      <div className="grid grid-flow-col grid-rows-10 md:grid-rows-5 gap-3">
+        {/* Image Box with Loading Skeleton */}
+        <div className="row-span-4 relative flex justify-center max-h-[500px] overflow-hidden rounded-2xl bg-gray-900 border border-gray-950">
+          {load && (
+            <div className="w-full h-full min-h-[260px] bg-gray-800 animate-pulse flex items-center justify-center text-gray-500 text-sm">
+              Loading image...
             </div>
+          )}
+          <img
+            src={props.img}
+            alt="Hostel preview"
+            onLoad={() => setLoad(false)}
+            onError={() => setLoad(false)}
+            className={`w-full h-full object-cover rounded-2xl transition-opacity duration-300 ${
+              load ? "opacity-0 absolute inset-0" : "opacity-100"
+            }`}
+          />
         </div>
-        </>
-    )
+
+        {/* Rooms Card */}
+        <div className="bg-gray-900 border border-gray-950 rounded-2xl break-words text-white p-4 shadow-sm">
+          <h2 className="text-2xl font-bold mb-1">Rooms</h2>
+          <p className="text-gray-300 leading-relaxed">{props.rooms}</p>
+        </div>
+
+        {/* Mess Card */}
+        <div className="bg-gray-800 border border-gray-950 rounded-2xl text-white p-4 shadow-sm">
+          <h3 className="text-xl font-bold mb-1">Mess</h3>
+          <p className="text-gray-300 leading-relaxed">{props.mess}</p>
+        </div>
+
+        {/* Air Conditioning Card (Conditional green/red) */}
+        <div className="bg-gray-800 border border-gray-950 rounded-2xl text-white p-4 shadow-sm">
+          <h3 className="text-xl font-bold mb-1">Air Conditioning</h3>
+          <p className={getStatusColor(props.air)}>{props.air}</p>
+        </div>
+
+        {/* Connectivity Card */}
+        <div className="bg-gray-800 border border-gray-950 rounded-2xl text-white p-4 shadow-sm">
+          <h3 className="text-xl font-bold mb-1">Connectivity</h3>
+          <p className="text-gray-300 leading-relaxed">{props.wifi}</p>
+        </div>
+
+        {/* Laundry Card */}
+        <div className="bg-gray-800 border border-gray-950 rounded-2xl text-white p-4 shadow-sm">
+          <h3 className="text-xl font-bold mb-1">Laundry</h3>
+          <p className="text-gray-300 leading-relaxed">{props.laundry}</p>
+        </div>
+
+        {/* Extra Card */}
+        <div className="bg-gray-800 border border-gray-950 rounded-2xl text-white p-4 shadow-sm">
+          <h3 className="text-xl font-bold mb-1">Extra</h3>
+          <p className="text-gray-300 leading-relaxed">{props.extra}</p>
+        </div>
+      </div>
+    </div>
+  );
 }
 
-export default Lay
-
-
-//wifi , mess , Air Conditioning , Laundry service , Connectivity
+export default Lay;
