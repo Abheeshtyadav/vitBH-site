@@ -1,6 +1,7 @@
 import Top from "../components/home/mcard"
 import anime from "../assets/anime.jpg"
 import { VscWorkspaceTrusted } from "react-icons/vsc";
+import { Link } from "react-router-dom";
 function Home() {
     return (
 
@@ -33,10 +34,11 @@ function Home() {
         <div className="bg-gray-800 h-200 flex justify-center ">
             <div>
                 <h1>Coming Soon</h1>
-                <a href="/review/bh1">Block 1</a>
+                <Link to='/review/bh1'>Block 1</Link>
+                <Link to='/review/bh'>Block 2,3,4,5,6,7,8</Link>
                 <a href="/review/bh">Block 2,3,4,5,6,7</a>
                 <a href="/review/gh1">gh1</a>
-                <a href="/review/bh2">gh2</a>
+                <a href="/review/gh2">gh2</a>
                 <a href="/review/specialb">Special block</a>
 
 

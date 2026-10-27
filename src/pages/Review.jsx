@@ -6,7 +6,8 @@ import bh from '../assets/restb.jpeg'
 import gh1 from '../assets/gh1.jpeg'
 import gh2 from '../assets/gh2.jpeg'
 import specialb from '../assets/sbg.jpeg'
-
+import { Link } from "react-router-dom"
+import { IoMdArrowBack } from "react-icons/io";
 
 
 const hostelData = {
@@ -79,9 +80,25 @@ function Review() {
 
   return (
     <>
-    <div className="flex justify-start md:mx-50">
-        <div className="text-white text-2xl p-1">
-            <h1>{curr.name}</h1>
+    <div className="md:mx-50">
+        <div className="text-white text-2xl p-1 flex justify-between">
+            <div>
+                <h1>{curr.name}</h1>
+
+            </div>
+            <div className="flex">
+                <div className="text-blue-700 p-2 decoration underline">
+                    <IoMdArrowBack />
+                </div>
+                <div>
+                    <Link to='/' className="text-blue-700 decoration underline"> Go back</Link>
+
+                </div>
+                
+                
+                
+            </div>
+            
              
         </div>
         

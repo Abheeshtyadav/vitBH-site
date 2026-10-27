@@ -47,7 +47,7 @@ function Rev(props) {
   return (
     <>
       {reviews.map((rev, index) => (
-        <div key={index} className="bg-gray-700 text-white mt-3 mb-3 rounded-xl overflow-hidden">
+        <div key={index} className="bg-gray-700 text-white mt-3 mb-3  overflow-hidden">
           <div>
             <div className="text-2xl p-3">
               <h1>{rev.name || "Anonymous"}</h1>
