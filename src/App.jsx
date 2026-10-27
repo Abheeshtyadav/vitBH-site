@@ -3,7 +3,7 @@ import Home from './pages/Home';
 import Review from './pages/Review';
 import Post from './pages/Post'
 import Navbar from "./components/navbar";
-
+import FourOFour from "./pages/404";
 function App(){
   return(
     <>
@@ -16,7 +16,8 @@ function App(){
     <Routes>
       <Route path="/" element={<Home />} />
       <Route path="/post" element={<Post />} />
-      <Route path="/review" element={<Review />}/> 
+      <Route path="/review/:id" element={<Review />}/> 
+      <Route path="/*" element={<FourOFour />}/>
     </Routes>
     
     </>
