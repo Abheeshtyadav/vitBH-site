@@ -31,40 +31,33 @@ function Home() {
         <div>
             
         </div>
-        <div className="bg-gray-800 h-200 flex justify-center text-white">
-            <div>
-                <h1>Coming Soon</h1>
-                <div className="m-4">
-                    <Link to='/review/bh1'>Block 1</Link>
 
+
+
+        <div className="bg-gray-800  flex justify-center text-white">
+
+            <div className="grid grid-cols-3 gap-3">
+                <div>
+                    <Top/>
                 </div>
-                <div className="m-4">
-                    <Link to='/review/bh'>Block 2,3,4,5,6,7,8</Link>
-
+                <div>
+                    <Top/>
                 </div>
-                <div className="m-4">
-
-                    <Link to='/review/gh1'>Girls hostel 1</Link>
-
+                <div>
+                    <Top/>
                 </div>
-
-                <div className="m-4">
-                    <Link to="/review/gh2">gh2</Link>
-
+                 <div>
+                    <Top/>
                 </div>
                 
-                
-                
-                <div className="m-4">
-
-                    <Link to="/review/specialb">Special block</Link>
-
-                </div>
-                
-                
-
 
             </div>
+
+
+        
+
+
+
         </div>
         
         </>
