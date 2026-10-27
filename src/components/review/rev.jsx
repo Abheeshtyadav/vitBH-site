@@ -1,6 +1,8 @@
 import axios from "axios"
 import { useEffect, useState } from "react"
 
+import Skeleton, { SkeletonTheme } from 'react-loading-skeleton';
+
 function Rev(props) {
   const [load, setload] = useState(true)
   const [reviews, setreviews] = useState([])
@@ -29,9 +31,9 @@ function Rev(props) {
   if (load) {
     return (
       <div className="bg-gray-700 text-white mt-3 mb-3 p-4 rounded-xl">
-        <h1 className="text-2xl font-bold">Loading...</h1>
+        <Skeleton className="mb-2" height={24}/>
         <hr className="my-2 border-gray-500" />
-        <p className="text-base text-gray-300">Fetching reviews</p>
+        <Skeleton  count={7} className="mt-1"/>
       </div>
     )
   }
