@@ -6,7 +6,7 @@ function Navbar() {
     return (
         <>
             <div className="flex justify-center sticky top-1 z-50 ml-5 mr-5 mt-2 ">
-                <div className="bg-black p-3 rounded-2xl md:w-1/2 w-full">
+                <div className="bg-black p-3 rounded-2xl md:w-1/2 w-full opacity-90">
                     <div className="text-white flex justify-between">
                         <div className="p-1.5">
                             <h1 className="font-bold">Vit Bhopal hostel</h1>
