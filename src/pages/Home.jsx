@@ -2,6 +2,11 @@ import Top from "../components/home/mcard"
 import anime from "../assets/anime.jpg"
 import { VscWorkspaceTrusted } from "react-icons/vsc";
 import { Link } from "react-router-dom";
+import bh1 from '../assets/block1.jpeg'
+import bh from '../assets/restb.jpeg'
+import gh1 from '../assets/gh1.jpeg'
+import gh2 from '../assets/gh2.jpeg'
+import specialb from '../assets/sbg.jpeg'
 function Home() {
     return (
 
@@ -34,20 +39,23 @@ function Home() {
 
 
 
-        <div className="bg-gray-800  flex justify-center text-white">
+        <div className="bg-gray-800  flex justify-center text-white p-2">
 
-            <div className="grid grid-cols-3 gap-3">
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-3">
                 <div>
-                    <Top/>
+                    <Top img={bh1} block = 'Block 1' lin='/review/bh1'/>
                 </div>
                 <div>
-                    <Top/>
+                    <Top img = {bh} block ='Rest of block' lin = '/review/bh'/>
                 </div>
                 <div>
-                    <Top/>
+                    <Top img = {gh1} block ='Girls hostel 1' lin = '/review/gh1'/>
                 </div>
                  <div>
-                    <Top/>
+                    <Top img = {gh2} block ='Girls Hostel 2' lin = '/review/gh2'/>
+                </div>
+                <div>
+                    <Top img = {specialb} block ='Special block' lin = '/review/specialb'/>
                 </div>
                 
 
@@ -57,6 +65,14 @@ function Home() {
         
 
 
+
+        </div>
+
+
+        <div className="h-100 bg-gray-900 text-white text-4xl flex justify-center p-9">
+            <div>
+                <h1>Campus tea coming soon</h1>
+            </div>
 
         </div>
         
