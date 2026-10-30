@@ -80,7 +80,7 @@ function Review() {
 
   return (
     <>
-    <div className="md:mx-50">
+    <div className="md:mx-50 mx-5">
         <div className="text-white text-2xl p-1 flex justify-between">
             <div>
                 <h1>{curr.name}</h1>
@@ -106,13 +106,13 @@ function Review() {
     </div>
    
     
-    <div className="border border-black rounded-2xl md:mx-50 mt-5">
+    <div className="rounded-2xl md:mx-50 mt-5 mx-5">
         
         
       <Lay img={curr.img} rooms={curr.rooms} mess = {curr.mess} wifi={curr.wifi} air={curr.air} extra={curr.extra}  laundry={curr.laundry}/>
     </div>
 
-    <div className="border border-black rounded-2xl md:mx-50 mt-5 gap-3">
+    <div className="border border-black rounded-2xl mx-5 md:mx-50 mt-5 gap-3">
         <div className="flex justify-center bg-gray-950 p-4 text-5xl rounded-t-2xl">
             <h1 className="text-white">Reviews</h1>
 

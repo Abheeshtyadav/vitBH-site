@@ -31,11 +31,34 @@ function Rev(props) {
 
   if (load) {
     return (
+      <>
+      
       <div className="bg-gray-700 text-white mt-3 mb-3 p-4 rounded-xl">
         <Skeleton className="mb-2" height={24}/>
         <hr className="my-2 border-gray-500" />
         <Skeleton  count={7} className="mt-1"/>
+
+              <hr className="border-gray-600" />
+    <div className="p-3">
+      <div 
+        
+        className="w-64 h-48 overflow-hidden rounded-xl bg-gray-800 border border-gray-600/50 cursor-pointer group relative"
+      >
+
+        <Skeleton height={200}/>
+
+       
+        <div className="absolute inset-0 bg-black/20 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center text-xs font-medium text-white">
+          
+        </div>
       </div>
+    </div>
+      </div>
+
+
+
+      </>
+      
     )
   }
 

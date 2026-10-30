@@ -71,7 +71,7 @@ function Home() {
 
         <div className="h-100 bg-gray-900 text-white text-4xl flex justify-center p-9">
             <div>
-                <h1>Campus tea coming soon</h1>
+                <h1 className="font-[Pinyon_Script,cursive]">Campus tea coming soon</h1>
             </div>
 
         </div>
