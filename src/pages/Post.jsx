@@ -28,7 +28,7 @@ function Post() {
     }
 
     try {
-      const res = await axios.post("http://127.0.0.1:5000/post/whatabheesht/tell", formData);
+      const res = await axios.post("https://hostel-review-server.vercel.app/post/whatabheesht/tell", formData);
 
       if (res.status === 200 || res.status === 201) {
         console.log(res)
