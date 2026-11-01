@@ -1,21 +1,34 @@
-function FourOFour(){
-    return(
-        <>
-        <div className="h-screen w-full">
-            <div className="text-9xl text-white mt-25 flex justify-center md:scale-100 hover:scale-200 active:scale-200 transition-all duration-500">
-                <div>
-                    <p>(≥o≤)</p>
+import { useEffect, useState } from "react";
 
-                </div>
-                
-            </div>
-            <div className="flex justify-center text-9xl text-white mx-5">
-                <h1>No page found</h1>
-            </div>
+const emo = [
+  ":(",
+  ":-(",
+  ":'(",
+  "T_T",
+  ";_;",
+  ":c",
+  "(╥﹏╥)",
+  "(._.)",
+  "ಥ_ಥ",
+  ":<"
+];
 
-        </div>
-        </>
-    )
+function FourOFour() {
+ 
+  const [num, setNum] = useState(() => Math.floor(Math.random() * emo.length));
+
+  return (
+    <div className="h-screen w-full flex flex-col justify-center items-center select-none">
+      <div className="text-9xl text-white mb-8 transition-transform duration-500 hover:scale-150 active:scale-150 cursor-default">
+        <p>{emo[num]}</p>
+      </div>
+
+      <div className="text-center text-white">
+        <h1 className="text-5xl md:text-7xl font-bold tracking-tight">404</h1>
+        <p className="text-xl md:text-2xl text-gray-400 mt-3">Page not found</p>
+      </div>
+    </div>
+  );
 }
 
-export default FourOFour
+export default FourOFour;
