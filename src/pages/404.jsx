@@ -19,7 +19,7 @@ function FourOFour() {
   const [randomEmo] = useState(() => emo[Math.floor(Math.random() * emo.length)]);
 
   return (
-    <div className="min-h-screen w-full flex flex-col justify-center items-center select-none bg-black px-4 text-center">
+    <div className="min-h-screen w-full flex flex-col justify-center items-center select-none  px-4 text-center">
     
       <div className="w-64 md:w-80 mb-6">
         <img src={er} alt="404 Page Not Found" className="w-full h-auto object-contain" />
