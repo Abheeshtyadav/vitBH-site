@@ -9,10 +9,10 @@ import specialb from '../assets/sbg.jpeg'
 import { Link } from "react-router-dom"
 import { IoMdArrowBack } from "react-icons/io";
 
-
+import Ai from "../components/review/ai"
 const hostelData = {
   bh1: {
-    name: "Boys Hostel Block 1",
+    name: "Block 1(Boys Block)",
     rooms: "Double/Triple/4 Bedded/6 Bedded/8 Bedded",
     mess: "renessense",
     air: "Ac and non ac rooms available",
@@ -22,7 +22,7 @@ const hostelData = {
     img: bh1
   },
   bh: {
-    name: "Boys Hostel Block 2,3,4,5,6,7,8",
+    name: "Premium Boys block",
     rooms: "Double/Triple/4 Bedded",
     mess: "Mayuri , safal , jmd , anchor",
     air: "ac and non ac",
@@ -32,7 +32,7 @@ const hostelData = {
     img: bh
   },
   gh1: {
-    name: "Girls block 1",
+    name: "Block 1(Girls block)",
     rooms: "Double/Triple/4 Bedded/6 Bedded/8 Bedded",
     mess: "Mayuri girls block1",
     air: "AC and Non ac rooms",
@@ -42,7 +42,7 @@ const hostelData = {
     img: gh1
   },
   gh2: {
-    name: "Girls block 2",
+    name: "Block 2(Girls block)",
     rooms: "Double/Triple/4 Bedded/6 Bedded/8 Bedded",
     mess: "Mayuri Girls Block 2",
     air: "AC and Non Ac rooms",
@@ -67,6 +67,7 @@ function Review() {
   
   const { id } = useParams()
   const curr = hostelData[id]
+  
   console.log(curr)
   
 
@@ -110,6 +111,13 @@ function Review() {
         
         
       <Lay img={curr.img} rooms={curr.rooms} mess = {curr.mess} wifi={curr.wifi} air={curr.air} extra={curr.extra}  laundry={curr.laundry}/>
+    </div>
+
+    <div className="border border-black rounded-2xl mx-5 md:mx-50 mt-5 gap-3 text-white">
+    <Ai block = {curr.name}/>
+
+      
+
     </div>
 
     <div className="border border-black rounded-2xl mx-5 md:mx-50 mt-5 gap-3">
