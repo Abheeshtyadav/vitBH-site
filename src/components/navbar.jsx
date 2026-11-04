@@ -40,7 +40,7 @@ function Navbar() {
 
                             </div>
                             
-                            <div className="hover:bg-white opacity-100 flex hover:text-black rounded-2xl p-1.5 duration-300 hover:underline decoration-dotted">
+{/*                             <div className="hover:bg-white opacity-100 flex hover:text-black rounded-2xl p-1.5 duration-300 hover:underline decoration-dotted">
                                 <div className="flex justify-between text-xl">
                                     <FcAbout />
                                 </div>
@@ -49,7 +49,7 @@ function Navbar() {
 
                                 </div>
                                 
-                            </div>
+                            </div> */}
 
                         </div>
                     </div>

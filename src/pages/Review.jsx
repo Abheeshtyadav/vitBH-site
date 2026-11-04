@@ -113,7 +113,7 @@ function Review() {
       <Lay img={curr.img} rooms={curr.rooms} mess = {curr.mess} wifi={curr.wifi} air={curr.air} extra={curr.extra}  laundry={curr.laundry}/>
     </div>
 
-    <div className="border border-black rounded-2xl mx-5 md:mx-50 mt-5 gap-3 text-white">
+    <div className="\ rounded-2xl mx-5 md:mx-50 mt-5 gap-3 text-white">
     <Ai block = {curr.name}/>
 
       
