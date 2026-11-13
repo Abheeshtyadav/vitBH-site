@@ -7,6 +7,7 @@ import bh from '../assets/restb.jpeg'
 import gh1 from '../assets/gh1.jpeg'
 import gh2 from '../assets/gh2.jpeg'
 import specialb from '../assets/sbg.jpeg'
+import Teas from "../components/home/teas";
 function Home() {
     return (
 
@@ -69,10 +70,20 @@ function Home() {
         </div>
 
 
-        <div className="h-100 bg-gray-900 text-white text-4xl flex justify-center p-9">
-            <div>
-                <h1 className="font-[Pinyon_Script,cursive]">Campus tea coming soon</h1>
+        <div className="bg-gray-900 text-white  p-9">
+            <div className="flex justify-center">
+                <div>
+                    <h1 className="font-[Pinyon_Script,cursive] text-8xl">Campus tea</h1>
+                    <div>
+                        <Teas />
+                    </div>
+
+                </div>
+                
+
+                
             </div>
+
 
         </div>
         
