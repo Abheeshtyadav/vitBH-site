@@ -12,19 +12,18 @@ import Teav from "../components/home/teav";
 import axios from "axios";
 import { useEffect, useState } from "react";
 function Home() {
-    const [tea , settea ] = useState([])
-    const [load , setload] = useState(true)
-    async function chai(){
-        const c = await axios.get("http://127.0.0.1:5000/teav")
+    const [tea, settea] = useState([])
+    const [refresh, setRefresh] = useState(0) 
+
+    async function chai() {
+        const c = await axios.get("https://hostel-review-server.vercel.app/teav")
         const carr = Object.values(c.data)
         settea(carr)
-
-
     }
+
     useEffect(() => {
         chai()
-
-    } , [])
+    }, [refresh])
     return (
 
         <>
@@ -91,7 +90,7 @@ function Home() {
                 <div>
                     <h1 className="font-[Pinyon_Script,cursive] text-8xl">Campus tea</h1>
                     <div>
-                        <Teas />
+                        <Teas onSubmitSuccess={() => setRefresh(prev => prev + 1)} />
                     </div>
                     <div className="bg-gray-600 rounded-2xl p-2 my-3">
                         {tea.map((e,i) =>(

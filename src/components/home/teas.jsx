@@ -13,8 +13,10 @@ function Teas(){
         formdata.append("name" , name)
         formdata.append("tea" , tea)
         try{
-            const send = await axios.post("http://127.0.0.1:5000/teas" , formdata)
-
+            const send = await axios.post("https://hostel-review-server.vercel.app/teas" , formdata)
+            onSubmitSuccess() 
+            setname("")
+            settea("")
         }
         catch (error){
             console.log(error)
