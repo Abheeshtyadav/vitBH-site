@@ -8,7 +8,23 @@ import gh1 from '../assets/gh1.jpeg'
 import gh2 from '../assets/gh2.jpeg'
 import specialb from '../assets/sbg.jpeg'
 import Teas from "../components/home/teas";
+import Teav from "../components/home/teav";
+import axios from "axios";
+import { useEffect, useState } from "react";
 function Home() {
+    const [tea , settea ] = useState([])
+    const [load , setload] = useState(true)
+    async function chai(){
+        const c = await axios.get("http://127.0.0.1:5000/teav")
+        const carr = Object.values(c.data)
+        settea(carr)
+
+
+    }
+    useEffect(() => {
+        chai()
+
+    } , [])
     return (
 
         <>
@@ -71,11 +87,22 @@ function Home() {
 
 
         <div className="bg-gray-900 text-white  p-9">
-            <div className="flex justify-center">
+            <div className="flex justify-center md:mx-30">
                 <div>
                     <h1 className="font-[Pinyon_Script,cursive] text-8xl">Campus tea</h1>
                     <div>
                         <Teas />
+                    </div>
+                    <div className="bg-gray-600 rounded-2xl p-2 my-3">
+                        {tea.map((e,i) =>(
+                            <div key={i}>
+                                <Teav name={e.name} tea={e.teaa} />
+                                <hr></hr>
+                            
+                            </div>
+                            
+
+                        ))}
                     </div>
 
                 </div>
